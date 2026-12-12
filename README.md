@@ -44,32 +44,8 @@ Layoffs-Data-Cleaning/
 ├── SQL/
 │   └── layoffs_data_cleaning.sql
 │
-├── Screenshots/
-│   ├── 01_data_exploration.png
-│   ├── 02_duplicate_detection.png
-│   ├── 03_data_standardization.png
-│   ├── 04_null_handling.png
-│   └── 05_final_validation.png
 │
 └── README.md
-```
-
-## 📸 Project Screenshots
-
-### 1. Data Exploration
-<!-- Add data exploration screenshot here -->
-
-### 2. Duplicate Detection & Removal
-<!-- Add duplicate detection screenshot here -->
-
-### 3. Data Standardization
-<!-- Add standardization screenshot here -->
-
-### 4. NULL Value Handling
-<!-- Add NULL handling screenshot here -->
-
-### 5. Final Data Validation
-<!-- Add final validation screenshot here -->
 
 ## 📈 Key Outcomes
 
